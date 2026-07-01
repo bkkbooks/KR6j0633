@@ -1,0 +1,45 @@
+canonical_identifier: bkk:krp/KR6j0633/v1
+canonical_location: https://kanripo.org/bkk/KR6j0633/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說大金剛香陀羅尼經
+  identifiers:
+    alt_id:
+    - T21n1401
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1401.xml
+    old_id: T21n1401
+  edition:
+    short: bkk
+editions:
+- short: 明
+  label: 明
+  source_xml_id: wit1
+- short: 宋
+  label: 宋
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0633_000.yaml, hash: 'sha256:d44387b979ae60bd7b70c5543091acfb67ac2c1f3cd7732c17a825a84471bd2c'}
+  - {seq: 1, filename: KR6j0633_001.yaml, hash: 'sha256:0e33d5994cb24547b585af4582b56772953ca55d46b6328b2ea01b0048475abc'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0633_001.markers.yaml, hash: 'sha256:74523cec17a428b54a2aa85a9877494bc9bcb45736986256d655c7c09b252beb'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0633_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1681
+  label: 佛說大金剛香陀羅尼經
+  type: juan
+  level: 1
+hash: sha256:459c866c35eaa946a46e26a99048c2b77f4b92b0c1a87698443d28b55a941795
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

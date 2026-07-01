@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0633/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說大金剛香陀羅尼經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1401.xml
+    old_id: T21n1401
+hash: sha256:d44387b979ae60bd7b70c5543091acfb67ac2c1f3cd7732c17a825a84471bd2c
