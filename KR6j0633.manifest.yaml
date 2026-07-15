@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0633/v1
 canonical_location: https://kanripo.org/bkk/KR6j0633/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說大金剛香陀羅尼經
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0633_000.yaml, hash: 'sha256:d44387b979ae60bd7b70c5543091acfb67ac2c1f3cd7732c17a825a84471bd2c'}
-  - {seq: 1, filename: KR6j0633_001.yaml, hash: 'sha256:4b033abe51ebb06aa232fc053670683f3ff2e53c8f6e78ee5fe236cd89131990'}
+  - {seq: 1, filename: KR6j0633_001.yaml, hash: 'sha256:be0a63e15bb130f661186ba6befed378108c5f82aa09821cbafa2972c6889b12'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0633_000.markers.yaml, hash: 'sha256:7c70306843b0cfbb7082b29f65ed14610ae39ebfd5587e1e9c6b55f53fe18ce6'}
-  - {seq: 1, role: markers, filename: assets/KR6j0633_001.markers.yaml, hash: 'sha256:441be92857710b2d936556e3e0f34a3d0d9d83e9e43c41836d10ba325b402d05'}
+  - {seq: 1, role: markers, filename: assets/KR6j0633_001.markers.yaml, hash: 'sha256:7f1d808fb2e8e298aafac4f555b62a7b606b2b5ce661c586d52d0b39d421f798'}
 table_of_contents:
 - ref:
     seq: 1
@@ -40,4 +40,7 @@ table_of_contents:
   label: 佛說大金剛香陀羅尼經
   type: juan
   level: 1
-hash: sha256:1e1f0546e2806f0607424c8971610188fecaf3aa5dff39ac2179e94118b0e2b3
+hash: sha256:f894c938d2b51e0cbd3b7ac09612d1325089e53af97021266f9f9af4914de9d4
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
